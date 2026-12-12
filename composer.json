@@ -1,5 +1,5 @@
 {
     "require": {
-        "inertiajs/inertia-laravel": "^2.0"
+        "inertiajs/inertia-laravel": "^3.8"
     }
 }
